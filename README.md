@@ -5,6 +5,8 @@
 pip install -r requirements.txt
 ```
 
+Note: best practice to do this in a Python venv
+
 ### Set Gemini API key
 Functionality to prompt Gemini API has been set up in one of the functions in utils.py
 This requires that we 1) get a Gemini API key 2) set it to the GEMINI_API_KEY environment variable
@@ -18,6 +20,8 @@ Windows
 ```
 export GEMINI_API_KEY = {YOUR_GEMINI_API_KEY}
 ```
+
+Note: treat your API keys like passwords, and do not upload them online anywhere
 
 # Play 2048
 
@@ -55,3 +59,11 @@ python simulate.py
 
 When run, 2048 will play on its own. Each move is determined by `solver.py`
 
+# Running unit tests
+
+Unit tests are housed in `src/tests`. 
+
+To run all unit tests, run:
+```
+python3 -m unittest discover
+```
